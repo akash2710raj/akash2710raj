@@ -2,6 +2,8 @@
 
 **Data Engineer · 7 Years · Spark · SQL · Databricks · Azure · Lakehouse · RAG**
 
+🏅 **Databricks Certified Data Engineer Professional**
+
 I build data pipelines on Spark, Databricks and Azure, with a focus on batch, streaming and RAG.
 
 ![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?logo=apachespark&logoColor=white)
