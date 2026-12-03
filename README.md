@@ -1,6 +1,6 @@
 # Hi, I'm Akash Raj 👋
 
-**Data Engineer · 6-7 years · Spark, SQL, Azure, Databricks**
+**Data Engineer · 7 Years · Spark · SQL · Databricks · Azure · Lakehouse · RAG**
 
 I build data pipelines on Spark, Databricks and Azure, with a focus on batch, streaming and RAG.
 
@@ -16,6 +16,7 @@ I build data pipelines on Spark, Databricks and Azure, with a focus on batch, st
 - **Platforms:** Databricks, Azure (ADLS Gen2, ADF, Key Vault, Event Hubs, Azure SQL)
 - **Streaming:** Kafka, Spark Structured Streaming
 - **GenAI:** RAG, Databricks Vector Search, Gemini
+- **Design:** Data Modeling, Lakehouse Architecture
 - **Languages:** SQL, Python
 
 ## 🚀 Projects
