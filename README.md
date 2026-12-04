@@ -28,4 +28,4 @@ I build data pipelines on Spark, Databricks and Azure, with a focus on batch, st
 | [rag-docs-qa](https://github.com/akash2710raj/rag-docs-qa) | Q&A over Spark, Databricks and Kafka docs with citations and a recall@k evaluation |
 | [northwind-azure-data-engineering](https://github.com/akash2710raj/northwind-azure-data-engineering) | End-to-end Azure pipeline with ADF, ADLS Gen2, Databricks, PySpark and Delta Lake |
 
-I also keep my SQL practice in [sql-practice](https://github.com/akash2710raj/sql-practice).
+I also keep my SQL and PySpark practice in [sql-pyspark-practice](https://github.com/akash2710raj/sql-pyspark-practice).
